@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS users (
 
 CREATE TABLE IF NOT EXISTS parties (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  party_type VARCHAR(20) NOT NOT NULL CHECK (party_type IN ('tenant','owner','supplier','customer','other')),
+  party_type VARCHAR(20) NOT NULL CHECK (party_type IN ('tenant','owner','supplier','customer','other')),
   name VARCHAR(200) NOT NULL,
   phone VARCHAR(50),
   email VARCHAR(255),
